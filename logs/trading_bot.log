@@ -1,0 +1,18 @@
+2026-07-07 05:48:08 | INFO     | trading_bot | Client initialized in DRY-RUN mode (no live API calls will be made).
+2026-07-07 05:48:08 | INFO     | trading_bot | Order request summary -> symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=None stop_price=None
+2026-07-07 05:48:08 | INFO     | trading_bot | Sending order request -> {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-07-07 05:48:08 | INFO     | trading_bot | [DRY-RUN] Simulated order response -> {'orderId': 725562575, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'side': 'BUY', 'type': 'MARKET', 'origQty': '0.01', 'executedQty': '0.01', 'avgPrice': '0', 'price': '0', 'timeInForce': 'GTC', 'updateTime': 1783403288437}
+2026-07-07 05:48:08 | INFO     | trading_bot | Order placed successfully -> orderId=725562575 status=FILLED executedQty=0.01 avgPrice=0
+2026-07-07 05:48:12 | INFO     | trading_bot | Client initialized in DRY-RUN mode (no live API calls will be made).
+2026-07-07 05:48:12 | INFO     | trading_bot | Order request summary -> symbol=BTCUSDT side=SELL type=LIMIT qty=0.02 price=65000.0 stop_price=None
+2026-07-07 05:48:12 | INFO     | trading_bot | Sending order request -> {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.02, 'price': 65000.0, 'timeInForce': 'GTC'}
+2026-07-07 05:48:12 | INFO     | trading_bot | [DRY-RUN] Simulated order response -> {'orderId': 709066987, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'SELL', 'type': 'LIMIT', 'origQty': '0.02', 'executedQty': '0', 'avgPrice': '0', 'price': '65000.0', 'timeInForce': 'GTC', 'updateTime': 1783403292883}
+2026-07-07 05:48:12 | INFO     | trading_bot | Order placed successfully -> orderId=709066987 status=NEW executedQty=0 avgPrice=0
+2026-07-07 05:48:12 | INFO     | trading_bot | Client initialized in DRY-RUN mode (no live API calls will be made).
+2026-07-07 05:48:12 | INFO     | trading_bot | Order request summary -> symbol=BTCUSDT side=BUY type=STOP_LIMIT qty=0.015 price=61000.0 stop_price=60500.0
+2026-07-07 05:48:12 | INFO     | trading_bot | Sending order request -> {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP', 'quantity': 0.015, 'price': 61000.0, 'timeInForce': 'GTC', 'stopPrice': 60500.0}
+2026-07-07 05:48:12 | INFO     | trading_bot | [DRY-RUN] Simulated order response -> {'orderId': 117073033, 'symbol': 'BTCUSDT', 'status': 'NEW', 'side': 'BUY', 'type': 'STOP', 'origQty': '0.015', 'executedQty': '0', 'avgPrice': '0', 'price': '61000.0', 'timeInForce': 'GTC', 'updateTime': 1783403292932}
+2026-07-07 05:48:12 | INFO     | trading_bot | Order placed successfully -> orderId=117073033 status=NEW executedQty=0 avgPrice=0
+2026-07-07 05:48:22 | INFO     | trading_bot | Client initialized in DRY-RUN mode (no live API calls will be made).
+2026-07-07 05:48:22 | WARNING  | trading_bot | Validation failed for order request: Quantity must be greater than 0.
+2026-07-07 05:48:22 | WARNING  | trading_bot | CLI exiting due to validation error: Quantity must be greater than 0.
